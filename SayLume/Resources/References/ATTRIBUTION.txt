@@ -1,0 +1,7 @@
+Free Spoken Digit Dataset (FSDD) — Jakobovski and contributors
+Source: https://github.com/Jakobovski/free-spoken-digit-dataset
+Dataset license: Creative Commons Attribution-ShareAlike 4.0 International
+https://creativecommons.org/licenses/by-sa/4.0/
+20 original, unmodified WAV recordings: 0 to 9, speakers jackson and nicolas, take 0.
+See manifest.json for the exact file URLs, text, speaker IDs, language, sample rates and SHA-256 checksums.
+The original recordings remain available under CC BY-SA 4.0. No endorsement is implied.

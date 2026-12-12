@@ -1,0 +1,8 @@
+.build/
+artifacts/
+build/
+DerivedData/
+*.xcuserstate
+xcuserdata/
+.DS_Store
+

@@ -1,0 +1,58 @@
+[
+  {
+    "file": "ba1.mp3",
+    "source": "https://github.com/davinfifield/mp3-chinese-pinyin-sound/blob/master/mp3/ba1.mp3",
+    "license": "Unlicense (repository)",
+    "size": 11808,
+    "sha256": "f06db941e3c312ea3816664327fd87c40ce1ffa1d966c85ac2c034f83bc01923"
+  },
+  {
+    "file": "ba2.mp3",
+    "source": "https://github.com/davinfifield/mp3-chinese-pinyin-sound/blob/master/mp3/ba2.mp3",
+    "license": "Unlicense (repository)",
+    "size": 15154,
+    "sha256": "50bd89c4e46ea477797e1f6f3487618c410d8838b8d5ab92b25538dc12d44b75"
+  },
+  {
+    "file": "ba3.mp3",
+    "source": "https://github.com/davinfifield/mp3-chinese-pinyin-sound/blob/master/mp3/ba3.mp3",
+    "license": "Unlicense (repository)",
+    "size": 15572,
+    "sha256": "566642c3e883a6f78bd9937e5a6fe22c75edccf8492385798e858c1d45287c2b"
+  },
+  {
+    "file": "ba4.mp3",
+    "source": "https://github.com/davinfifield/mp3-chinese-pinyin-sound/blob/master/mp3/ba4.mp3",
+    "license": "Unlicense (repository)",
+    "size": 26857,
+    "sha256": "34a89d80fc92735e893a2d725d0fb6a0f8eb4df290be08c76ad841a3cf16b179"
+  },
+  {
+    "file": "ma1.mp3",
+    "source": "https://github.com/davinfifield/mp3-chinese-pinyin-sound/blob/master/mp3/ma1.mp3",
+    "license": "Unlicense (repository)",
+    "size": 11392,
+    "sha256": "b3a707db7e35ea05298da7c7e7934ef773afcc2d60bec2b5d92542b6448a069b"
+  },
+  {
+    "file": "ma2.mp3",
+    "source": "https://github.com/davinfifield/mp3-chinese-pinyin-sound/blob/master/mp3/ma2.mp3",
+    "license": "Unlicense (repository)",
+    "size": 21423,
+    "sha256": "b7b771aa68a7f46bf8f2bcb567c8c4a96ddce280a6915054bcdb75cb4460c52b"
+  },
+  {
+    "file": "ma3.mp3",
+    "source": "https://github.com/davinfifield/mp3-chinese-pinyin-sound/blob/master/mp3/ma3.mp3",
+    "license": "Unlicense (repository)",
+    "size": 21841,
+    "sha256": "f331d0497aad23126928044c51e6b824d79fb09f113c428ae4beab2d3e069a40"
+  },
+  {
+    "file": "ma4.mp3",
+    "source": "https://github.com/davinfifield/mp3-chinese-pinyin-sound/blob/master/mp3/ma4.mp3",
+    "license": "Unlicense (repository)",
+    "size": 22259,
+    "sha256": "d31b7468d2a822661304104cb6b3eb5d66d694490f9d2dafdb7c51d5a0f2a3f4"
+  }
+]

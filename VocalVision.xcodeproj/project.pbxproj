@@ -1,0 +1,591 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		E20000000000000000000021 /* SayLumeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E10000000000000000000011 /* SayLumeApp.swift */; };
+		E20000000000000000000022 /* Models.swift in Sources */ = {isa = PBXBuildFile; fileRef = E10000000000000000000012 /* Models.swift */; };
+		E20000000000000000000023 /* AppModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = E10000000000000000000013 /* AppModel.swift */; };
+		E20000000000000000000024 /* AudioAndCamera.swift in Sources */ = {isa = PBXBuildFile; fileRef = E10000000000000000000014 /* AudioAndCamera.swift */; };
+		E20000000000000000000025 /* MouthAnimation.swift in Sources */ = {isa = PBXBuildFile; fileRef = E10000000000000000000015 /* MouthAnimation.swift */; };
+		E20000000000000000000026 /* RootAndOnboarding.swift in Sources */ = {isa = PBXBuildFile; fileRef = E10000000000000000000016 /* RootAndOnboarding.swift */; };
+		E20000000000000000000027 /* MouthPractice.swift in Sources */ = {isa = PBXBuildFile; fileRef = E10000000000000000000017 /* MouthPractice.swift */; };
+		E20000000000000000000028 /* LibraryAndProfile.swift in Sources */ = {isa = PBXBuildFile; fileRef = E10000000000000000000018 /* LibraryAndProfile.swift */; };
+		E20000000000000000000029 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = E10000000000000000000019 /* Assets.xcassets */; };
+		E2000000000000000000002A /* PrivacyInfo.xcprivacy in Resources */ = {isa = PBXBuildFile; fileRef = E1000000000000000000001A /* PrivacyInfo.xcprivacy */; };
+		E2000000000000000000002B /* AudioAnalysisEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = E1000000000000000000001E /* AudioAnalysisEngine.swift */; };
+		E2000000000000000000002C /* THIRD_PARTY_NOTICES.md in Resources */ = {isa = PBXBuildFile; fileRef = E1000000000000000000001F /* THIRD_PARTY_NOTICES.md */; };
+		A20000000000000000000000 /* FeedbackEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000000; };
+		A20000000000000000000001 /* LabAlignment.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000001; };
+		A20000000000000000000002 /* LabAnalysis.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000002; };
+		A20000000000000000000003 /* PronunciationMapView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000003; };
+		CB000000000000000000000C /* MapFusion.c in Sources */ = {isa = PBXBuildFile; fileRef = CA000000000000000000000C; };
+		CB0000000000000000000011 /* PracticeFeed.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000011; };
+		CB0000000000000000000017 /* SpeechRender.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000017; };
+		CB0000000000000000000018 /* UnifiedMapGenerator.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA0000000000000000000018; };
+		A20000000000000000000004 /* LabDSP.c in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000004; };
+		A20000000000000000000006 /* PracticeSession.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000006; };
+		A20000000000000000000007 /* LabTarget.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000007; };
+		A20000000000000000000008 /* PracticeCoach.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000008; };
+		A20000000000000000000009 /* UnifiedPronunciationMap.swift in Sources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000009; };
+		A2000000000000000000000A /* FeatureFusion.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000A; };
+		A2000000000000000000000B /* VoiceFeatures.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000B; };
+		A2000000000000000000000C /* GuidedPracticeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000C; };
+		A2000000000000000000000D /* Localizable.xcstrings in Resources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000D; };
+		A2000000000000000000000E /* 0_jackson_0.wav in Resources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000E; };
+		A2000000000000000000000F /* 0_nicolas_0.wav in Resources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000000F; };
+		A20000000000000000000010 /* 1_jackson_0.wav in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000010; };
+		A20000000000000000000011 /* 1_nicolas_0.wav in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000011; };
+		A20000000000000000000012 /* 2_jackson_0.wav in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000012; };
+		A20000000000000000000013 /* 2_nicolas_0.wav in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000013; };
+		A20000000000000000000014 /* 3_jackson_0.wav in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000014; };
+		A20000000000000000000015 /* 3_nicolas_0.wav in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000015; };
+		A20000000000000000000016 /* 4_jackson_0.wav in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000016; };
+		A20000000000000000000017 /* 4_nicolas_0.wav in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000017; };
+		A20000000000000000000018 /* 5_jackson_0.wav in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000018; };
+		A20000000000000000000019 /* 5_nicolas_0.wav in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000019; };
+		A2000000000000000000001A /* 6_jackson_0.wav in Resources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000001A; };
+		A2000000000000000000001B /* 6_nicolas_0.wav in Resources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000001B; };
+		A2000000000000000000001C /* 7_jackson_0.wav in Resources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000001C; };
+		A2000000000000000000001D /* 7_nicolas_0.wav in Resources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000001D; };
+		A2000000000000000000001E /* 8_jackson_0.wav in Resources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000001E; };
+		A2000000000000000000001F /* 8_nicolas_0.wav in Resources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000001F; };
+		A20000000000000000000020 /* 9_jackson_0.wav in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000020; };
+		A20000000000000000000021 /* 9_nicolas_0.wav in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000021; };
+		A20000000000000000000022 /* ATTRIBUTION.txt in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000022; };
+		A20000000000000000000023 /* ba1.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000023; };
+		A20000000000000000000024 /* ba2.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000024; };
+		A20000000000000000000025 /* ba3.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000025; };
+		A20000000000000000000026 /* ba4.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000026; };
+		A20000000000000000000027 /* ma1.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000027; };
+		A20000000000000000000028 /* ma2.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000028; };
+		A20000000000000000000029 /* ma3.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = A10000000000000000000029; };
+		A2000000000000000000002A /* ma4.mp3 in Resources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000002A; };
+		A2000000000000000000002B /* manifest.json in Resources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000002B; };
+		A2000000000000000000002C /* PINYIN-LICENSE.txt in Resources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000002C; };
+		A2000000000000000000002D /* tones.json in Resources */ = {isa = PBXBuildFile; fileRef = A1000000000000000000002D; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		E10000000000000000000010 /* VocalVision.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = VocalVision.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		E10000000000000000000011 /* SayLumeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = SayLumeApp.swift; sourceTree = "<group>"; };
+		E10000000000000000000012 /* Models.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Models.swift; sourceTree = "<group>"; };
+		E10000000000000000000013 /* AppModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppModel.swift; sourceTree = "<group>"; };
+		E10000000000000000000014 /* AudioAndCamera.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioAndCamera.swift; sourceTree = "<group>"; };
+		E10000000000000000000015 /* MouthAnimation.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MouthAnimation.swift; sourceTree = "<group>"; };
+		E10000000000000000000016 /* RootAndOnboarding.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = RootAndOnboarding.swift; sourceTree = "<group>"; };
+		E10000000000000000000017 /* MouthPractice.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = MouthPractice.swift; sourceTree = "<group>"; };
+		E10000000000000000000018 /* LibraryAndProfile.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = LibraryAndProfile.swift; sourceTree = "<group>"; };
+		E10000000000000000000019 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		E1000000000000000000001A /* PrivacyInfo.xcprivacy */ = {isa = PBXFileReference; lastKnownFileType = text.xml; name = PrivacyInfo.xcprivacy; path = SayLume/Resources/PrivacyInfo.xcprivacy; sourceTree = SOURCE_ROOT; };
+		E1000000000000000000001B /* README.zh-CN.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = "README.zh-CN.md"; sourceTree = "<group>"; };
+		E1000000000000000000001C /* THIRD_PARTY_NOTICES.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = THIRD_PARTY_NOTICES.md; sourceTree = "<group>"; };
+		E1000000000000000000001D /* project.yml */ = {isa = PBXFileReference; lastKnownFileType = text.yaml; path = project.yml; sourceTree = "<group>"; };
+		E1000000000000000000001E /* AudioAnalysisEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AudioAnalysisEngine.swift; sourceTree = "<group>"; };
+		E1000000000000000000001F /* THIRD_PARTY_NOTICES.md */ = {isa = PBXFileReference; lastKnownFileType = net.daringfireball.markdown; path = THIRD_PARTY_NOTICES.md; sourceTree = "<group>"; };
+		A10000000000000000000000 /* FeedbackEngine.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "FeedbackEngine.swift"; path = "SayLume/FeedbackEngine.swift"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000001 /* LabAlignment.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LabAlignment.swift"; path = "SayLume/LabAlignment.swift"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000002 /* LabAnalysis.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LabAnalysis.swift"; path = "SayLume/LabAnalysis.swift"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000003 /* PronunciationMapView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PronunciationMapView.swift"; path = "SayLume/PronunciationMapView.swift"; sourceTree = SOURCE_ROOT; };
+		CA000000000000000000000C /* MapFusion.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = "MapFusion.c"; path = "SayLume/MapFusion.c"; sourceTree = SOURCE_ROOT; };
+		CA0000000000000000000011 /* PracticeFeed.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PracticeFeed.swift"; path = "SayLume/PracticeFeed.swift"; sourceTree = SOURCE_ROOT; };
+		CA0000000000000000000017 /* SpeechRender.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "SpeechRender.swift"; path = "SayLume/SpeechRender.swift"; sourceTree = SOURCE_ROOT; };
+		CA0000000000000000000018 /* UnifiedMapGenerator.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "UnifiedMapGenerator.swift"; path = "SayLume/UnifiedMapGenerator.swift"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000004 /* LabDSP.c */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.c; name = "LabDSP.c"; path = "SayLume/LabDSP.c"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000005 /* LabDSP.h */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.c.h; name = "LabDSP.h"; path = "SayLume/LabDSP.h"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000006 /* PracticeSession.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PracticeSession.swift"; path = "SayLume/PracticeSession.swift"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000007 /* LabTarget.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "LabTarget.swift"; path = "SayLume/LabTarget.swift"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000008 /* PracticeCoach.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "PracticeCoach.swift"; path = "SayLume/PracticeCoach.swift"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000009 /* UnifiedPronunciationMap.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "UnifiedPronunciationMap.swift"; path = "SayLume/UnifiedPronunciationMap.swift"; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000000A /* FeatureFusion.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "FeatureFusion.swift"; path = "SayLume/FeatureFusion.swift"; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000000B /* VoiceFeatures.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "VoiceFeatures.swift"; path = "SayLume/VoiceFeatures.swift"; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000000C /* GuidedPracticeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; name = "GuidedPracticeView.swift"; path = "SayLume/GuidedPracticeView.swift"; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000000D /* Localizable.xcstrings */ = {isa = PBXFileReference; lastKnownFileType = text.json.xcstrings; name = "Localizable.xcstrings"; path = "SayLume/Resources/Localizable.xcstrings"; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000000E /* 0_jackson_0.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "0_jackson_0.wav"; path = "SayLume/Resources/References/0_jackson_0.wav"; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000000F /* 0_nicolas_0.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "0_nicolas_0.wav"; path = "SayLume/Resources/References/0_nicolas_0.wav"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000010 /* 1_jackson_0.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "1_jackson_0.wav"; path = "SayLume/Resources/References/1_jackson_0.wav"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000011 /* 1_nicolas_0.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "1_nicolas_0.wav"; path = "SayLume/Resources/References/1_nicolas_0.wav"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000012 /* 2_jackson_0.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "2_jackson_0.wav"; path = "SayLume/Resources/References/2_jackson_0.wav"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000013 /* 2_nicolas_0.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "2_nicolas_0.wav"; path = "SayLume/Resources/References/2_nicolas_0.wav"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000014 /* 3_jackson_0.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "3_jackson_0.wav"; path = "SayLume/Resources/References/3_jackson_0.wav"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000015 /* 3_nicolas_0.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "3_nicolas_0.wav"; path = "SayLume/Resources/References/3_nicolas_0.wav"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000016 /* 4_jackson_0.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "4_jackson_0.wav"; path = "SayLume/Resources/References/4_jackson_0.wav"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000017 /* 4_nicolas_0.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "4_nicolas_0.wav"; path = "SayLume/Resources/References/4_nicolas_0.wav"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000018 /* 5_jackson_0.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "5_jackson_0.wav"; path = "SayLume/Resources/References/5_jackson_0.wav"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000019 /* 5_nicolas_0.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "5_nicolas_0.wav"; path = "SayLume/Resources/References/5_nicolas_0.wav"; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000001A /* 6_jackson_0.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "6_jackson_0.wav"; path = "SayLume/Resources/References/6_jackson_0.wav"; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000001B /* 6_nicolas_0.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "6_nicolas_0.wav"; path = "SayLume/Resources/References/6_nicolas_0.wav"; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000001C /* 7_jackson_0.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "7_jackson_0.wav"; path = "SayLume/Resources/References/7_jackson_0.wav"; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000001D /* 7_nicolas_0.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "7_nicolas_0.wav"; path = "SayLume/Resources/References/7_nicolas_0.wav"; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000001E /* 8_jackson_0.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "8_jackson_0.wav"; path = "SayLume/Resources/References/8_jackson_0.wav"; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000001F /* 8_nicolas_0.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "8_nicolas_0.wav"; path = "SayLume/Resources/References/8_nicolas_0.wav"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000020 /* 9_jackson_0.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "9_jackson_0.wav"; path = "SayLume/Resources/References/9_jackson_0.wav"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000021 /* 9_nicolas_0.wav */ = {isa = PBXFileReference; lastKnownFileType = audio.wav; name = "9_nicolas_0.wav"; path = "SayLume/Resources/References/9_nicolas_0.wav"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000022 /* ATTRIBUTION.txt */ = {isa = PBXFileReference; lastKnownFileType = text; name = "ATTRIBUTION.txt"; path = "SayLume/Resources/References/ATTRIBUTION.txt"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000023 /* ba1.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; name = "ba1.mp3"; path = "SayLume/Resources/References/ba1.mp3"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000024 /* ba2.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; name = "ba2.mp3"; path = "SayLume/Resources/References/ba2.mp3"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000025 /* ba3.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; name = "ba3.mp3"; path = "SayLume/Resources/References/ba3.mp3"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000026 /* ba4.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; name = "ba4.mp3"; path = "SayLume/Resources/References/ba4.mp3"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000027 /* ma1.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; name = "ma1.mp3"; path = "SayLume/Resources/References/ma1.mp3"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000028 /* ma2.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; name = "ma2.mp3"; path = "SayLume/Resources/References/ma2.mp3"; sourceTree = SOURCE_ROOT; };
+		A10000000000000000000029 /* ma3.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; name = "ma3.mp3"; path = "SayLume/Resources/References/ma3.mp3"; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000002A /* ma4.mp3 */ = {isa = PBXFileReference; lastKnownFileType = audio.mp3; name = "ma4.mp3"; path = "SayLume/Resources/References/ma4.mp3"; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000002B /* manifest.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = "manifest.json"; path = "SayLume/Resources/References/manifest.json"; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000002C /* PINYIN-LICENSE.txt */ = {isa = PBXFileReference; lastKnownFileType = text; name = "PINYIN-LICENSE.txt"; path = "SayLume/Resources/References/PINYIN-LICENSE.txt"; sourceTree = SOURCE_ROOT; };
+		A1000000000000000000002D /* tones.json */ = {isa = PBXFileReference; lastKnownFileType = text.json; name = "tones.json"; path = "SayLume/Resources/References/tones.json"; sourceTree = SOURCE_ROOT; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		E1000000000000000000000E /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		E10000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				E10000000000000000000004 /* VocalVision */,
+				E1000000000000000000001B /* README.zh-CN.md */,
+				E1000000000000000000001C /* THIRD_PARTY_NOTICES.md */,
+				E1000000000000000000001D /* project.yml */,
+				E10000000000000000000003 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		E10000000000000000000003 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				E10000000000000000000010 /* VocalVision.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		E10000000000000000000004 /* VocalVision */ = {
+			isa = PBXGroup;
+			children = (
+				E10000000000000000000011 /* SayLumeApp.swift */,
+				E10000000000000000000012 /* Models.swift */,
+				E10000000000000000000013 /* AppModel.swift */,
+				E10000000000000000000014 /* AudioAndCamera.swift */,
+				E10000000000000000000015 /* MouthAnimation.swift */,
+				E10000000000000000000016 /* RootAndOnboarding.swift */,
+				E10000000000000000000017 /* MouthPractice.swift */,
+				E10000000000000000000018 /* LibraryAndProfile.swift */,
+				E1000000000000000000001E /* AudioAnalysisEngine.swift */,
+				A10000000000000000000000 /* FeedbackEngine.swift */,
+				A10000000000000000000001 /* LabAlignment.swift */,
+				A10000000000000000000002 /* LabAnalysis.swift */,
+				A10000000000000000000003 /* PronunciationMapView.swift */,
+				CA000000000000000000000C /* MapFusion.c */,
+				CA0000000000000000000011 /* PracticeFeed.swift */,
+				CA0000000000000000000017 /* SpeechRender.swift */,
+				CA0000000000000000000018 /* UnifiedMapGenerator.swift */,
+				A10000000000000000000004 /* LabDSP.c */,
+				A10000000000000000000005 /* LabDSP.h */,
+				A10000000000000000000006 /* PracticeSession.swift */,
+				A10000000000000000000007 /* LabTarget.swift */,
+				A10000000000000000000008 /* PracticeCoach.swift */,
+				A10000000000000000000009 /* UnifiedPronunciationMap.swift */,
+				A1000000000000000000000A /* FeatureFusion.swift */,
+				A1000000000000000000000B /* VoiceFeatures.swift */,
+				A1000000000000000000000C /* GuidedPracticeView.swift */,
+				E10000000000000000000005 /* Resources */,
+			);
+			path = SayLume;
+			sourceTree = "<group>";
+		};
+		E10000000000000000000005 /* Resources */ = {
+			isa = PBXGroup;
+			children = (
+				A1000000000000000000000D /* Localizable.xcstrings */,
+				A1000000000000000000000E /* 0_jackson_0.wav */,
+				A1000000000000000000000F /* 0_nicolas_0.wav */,
+				A10000000000000000000010 /* 1_jackson_0.wav */,
+				A10000000000000000000011 /* 1_nicolas_0.wav */,
+				A10000000000000000000012 /* 2_jackson_0.wav */,
+				A10000000000000000000013 /* 2_nicolas_0.wav */,
+				A10000000000000000000014 /* 3_jackson_0.wav */,
+				A10000000000000000000015 /* 3_nicolas_0.wav */,
+				A10000000000000000000016 /* 4_jackson_0.wav */,
+				A10000000000000000000017 /* 4_nicolas_0.wav */,
+				A10000000000000000000018 /* 5_jackson_0.wav */,
+				A10000000000000000000019 /* 5_nicolas_0.wav */,
+				A1000000000000000000001A /* 6_jackson_0.wav */,
+				A1000000000000000000001B /* 6_nicolas_0.wav */,
+				A1000000000000000000001C /* 7_jackson_0.wav */,
+				A1000000000000000000001D /* 7_nicolas_0.wav */,
+				A1000000000000000000001E /* 8_jackson_0.wav */,
+				A1000000000000000000001F /* 8_nicolas_0.wav */,
+				A10000000000000000000020 /* 9_jackson_0.wav */,
+				A10000000000000000000021 /* 9_nicolas_0.wav */,
+				A10000000000000000000022 /* ATTRIBUTION.txt */,
+				A10000000000000000000023 /* ba1.mp3 */,
+				A10000000000000000000024 /* ba2.mp3 */,
+				A10000000000000000000025 /* ba3.mp3 */,
+				A10000000000000000000026 /* ba4.mp3 */,
+				A10000000000000000000027 /* ma1.mp3 */,
+				A10000000000000000000028 /* ma2.mp3 */,
+				A10000000000000000000029 /* ma3.mp3 */,
+				A1000000000000000000002A /* ma4.mp3 */,
+				A1000000000000000000002B /* manifest.json */,
+				A1000000000000000000002C /* PINYIN-LICENSE.txt */,
+				A1000000000000000000002D /* tones.json */,
+				E10000000000000000000019 /* Assets.xcassets */,
+				E1000000000000000000001A /* PrivacyInfo.xcprivacy */,
+				E1000000000000000000001F /* THIRD_PARTY_NOTICES.md */,
+			);
+			path = Resources;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		E10000000000000000000006 /* VocalVision */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = E10000000000000000000008 /* Build configuration list for PBXNativeTarget "VocalVision" */;
+			buildPhases = (
+				E1000000000000000000000D /* Sources */,
+				E1000000000000000000000E /* Frameworks */,
+				E1000000000000000000000F /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = VocalVision;
+			productName = VocalVision;
+			productReference = E10000000000000000000010 /* VocalVision.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		E10000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					E10000000000000000000006 = {
+						CreatedOnToolsVersion = 16.0;
+					};
+				};
+			};
+			buildConfigurationList = E10000000000000000000007 /* Build configuration list for PBXProject "VocalVision" */;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				"zh-Hans",
+				Base,
+			);
+			mainGroup = E10000000000000000000002;
+			productRefGroup = E10000000000000000000003 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				E10000000000000000000006 /* VocalVision */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		E1000000000000000000000F /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A2000000000000000000000D /* Localizable.xcstrings in Resources */,
+				A2000000000000000000000E /* 0_jackson_0.wav in Resources */,
+				A2000000000000000000000F /* 0_nicolas_0.wav in Resources */,
+				A20000000000000000000010 /* 1_jackson_0.wav in Resources */,
+				A20000000000000000000011 /* 1_nicolas_0.wav in Resources */,
+				A20000000000000000000012 /* 2_jackson_0.wav in Resources */,
+				A20000000000000000000013 /* 2_nicolas_0.wav in Resources */,
+				A20000000000000000000014 /* 3_jackson_0.wav in Resources */,
+				A20000000000000000000015 /* 3_nicolas_0.wav in Resources */,
+				A20000000000000000000016 /* 4_jackson_0.wav in Resources */,
+				A20000000000000000000017 /* 4_nicolas_0.wav in Resources */,
+				A20000000000000000000018 /* 5_jackson_0.wav in Resources */,
+				A20000000000000000000019 /* 5_nicolas_0.wav in Resources */,
+				A2000000000000000000001A /* 6_jackson_0.wav in Resources */,
+				A2000000000000000000001B /* 6_nicolas_0.wav in Resources */,
+				A2000000000000000000001C /* 7_jackson_0.wav in Resources */,
+				A2000000000000000000001D /* 7_nicolas_0.wav in Resources */,
+				A2000000000000000000001E /* 8_jackson_0.wav in Resources */,
+				A2000000000000000000001F /* 8_nicolas_0.wav in Resources */,
+				A20000000000000000000020 /* 9_jackson_0.wav in Resources */,
+				A20000000000000000000021 /* 9_nicolas_0.wav in Resources */,
+				A20000000000000000000022 /* ATTRIBUTION.txt in Resources */,
+				A20000000000000000000023 /* ba1.mp3 in Resources */,
+				A20000000000000000000024 /* ba2.mp3 in Resources */,
+				A20000000000000000000025 /* ba3.mp3 in Resources */,
+				A20000000000000000000026 /* ba4.mp3 in Resources */,
+				A20000000000000000000027 /* ma1.mp3 in Resources */,
+				A20000000000000000000028 /* ma2.mp3 in Resources */,
+				A20000000000000000000029 /* ma3.mp3 in Resources */,
+				A2000000000000000000002A /* ma4.mp3 in Resources */,
+				A2000000000000000000002B /* manifest.json in Resources */,
+				A2000000000000000000002C /* PINYIN-LICENSE.txt in Resources */,
+				A2000000000000000000002D /* tones.json in Resources */,
+				E20000000000000000000029 /* Assets.xcassets in Resources */,
+				E2000000000000000000002A /* PrivacyInfo.xcprivacy in Resources */,
+				E2000000000000000000002C /* THIRD_PARTY_NOTICES.md in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		E1000000000000000000000D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				A20000000000000000000000 /* FeedbackEngine.swift in Sources */,
+				A20000000000000000000001 /* LabAlignment.swift in Sources */,
+				A20000000000000000000002 /* LabAnalysis.swift in Sources */,
+				A20000000000000000000003 /* PronunciationMapView.swift in Sources */,
+				CB000000000000000000000C /* MapFusion.c in Sources */,
+				CB0000000000000000000011 /* PracticeFeed.swift in Sources */,
+				CB0000000000000000000017 /* SpeechRender.swift in Sources */,
+				CB0000000000000000000018 /* UnifiedMapGenerator.swift in Sources */,
+				A20000000000000000000004 /* LabDSP.c in Sources */,
+				A20000000000000000000006 /* PracticeSession.swift in Sources */,
+				A20000000000000000000007 /* LabTarget.swift in Sources */,
+				A20000000000000000000008 /* PracticeCoach.swift in Sources */,
+				A20000000000000000000009 /* UnifiedPronunciationMap.swift in Sources */,
+				A2000000000000000000000A /* FeatureFusion.swift in Sources */,
+				A2000000000000000000000B /* VoiceFeatures.swift in Sources */,
+				A2000000000000000000000C /* GuidedPracticeView.swift in Sources */,
+				E20000000000000000000021 /* SayLumeApp.swift in Sources */,
+				E20000000000000000000022 /* Models.swift in Sources */,
+				E20000000000000000000023 /* AppModel.swift in Sources */,
+				E20000000000000000000024 /* AudioAndCamera.swift in Sources */,
+				E20000000000000000000025 /* MouthAnimation.swift in Sources */,
+				E20000000000000000000026 /* RootAndOnboarding.swift in Sources */,
+				E20000000000000000000027 /* MouthPractice.swift in Sources */,
+				E20000000000000000000028 /* LibraryAndProfile.swift in Sources */,
+				E2000000000000000000002B /* AudioAnalysisEngine.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		E10000000000000000000009 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		E1000000000000000000000A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu17;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		E1000000000000000000000B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = VocalVision;
+				INFOPLIST_KEY_NSCameraUsageDescription = "VocalVision uses the front camera so you can compare your mouth with the model.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "VocalVision records pronunciation practice and analyzes pitch and loudness on this device.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.3;
+				PRODUCT_BUNDLE_IDENTIFIER = com.saylume.speech;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_OBJC_BRIDGING_HEADER = SayLume/LabDSP.h;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		E1000000000000000000000C /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 4;
+				DEVELOPMENT_ASSET_PATHS = "";
+				ENABLE_PREVIEWS = YES;
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = VocalVision;
+				INFOPLIST_KEY_NSCameraUsageDescription = "VocalVision uses the front camera so you can compare your mouth with the model.";
+				INFOPLIST_KEY_NSMicrophoneUsageDescription = "VocalVision records pronunciation practice and analyzes pitch and loudness on this device.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UIApplicationSupportsIndirectInputEvents = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPad = "UIInterfaceOrientationPortrait UIInterfaceOrientationPortraitUpsideDown UIInterfaceOrientationLandscapeLeft UIInterfaceOrientationLandscapeRight";
+				INFOPLIST_KEY_UISupportedInterfaceOrientations_iPhone = UIInterfaceOrientationPortrait;
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				MARKETING_VERSION = 1.3;
+				PRODUCT_BUNDLE_IDENTIFIER = com.saylume.speech;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SUPPORTED_PLATFORMS = "iphoneos iphonesimulator";
+				SWIFT_EMIT_LOC_STRINGS = YES;
+				SWIFT_STRICT_CONCURRENCY = minimal;
+				SWIFT_OBJC_BRIDGING_HEADER = SayLume/LabDSP.h;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		E10000000000000000000007 /* Build configuration list for PBXProject "VocalVision" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E10000000000000000000009 /* Debug */,
+				E1000000000000000000000A /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		E10000000000000000000008 /* Build configuration list for PBXNativeTarget "VocalVision" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E1000000000000000000000B /* Debug */,
+				E1000000000000000000000C /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = E10000000000000000000001 /* Project object */;
+}
